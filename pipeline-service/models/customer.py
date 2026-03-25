@@ -24,6 +24,6 @@ class Customer(Base):
             "phone": self.phone,
             "address": self.address,
             "date_of_birth": str(self.date_of_birth) if self.date_of_birth else None,
-            "account_balance": float(self.account_balance) if self.account_balance else None,
+            "account_balance": float(self.account_balance) if self.account_balance is not None else None,
             "created_at": self.created_at.isoformat() if self.created_at else None,
         }
